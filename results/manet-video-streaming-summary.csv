@@ -1,0 +1,5 @@
+protocol,mobility,flows,tx_packets,rx_packets,lost_packets,avg_throughput_kbps,total_throughput_kbps,avg_delay_ms,avg_jitter_ms,pdr_percent,packet_loss_percent
+AODV,GaussMarkov,5,121567,90734,30831,766.84,3834.21,28.91,1.84,74.64,25.36
+OLSR,GaussMarkov,5,121567,97664,23901,825.41,4127.03,35.28,2.72,80.34,19.66
+AODV,RandomWaypoint,5,121744,100934,19390,851.67,4258.33,23.38,1.69,82.91,17.09
+OLSR,RandomWaypoint,5,121744,106742,14041,900.69,4503.44,16.80,1.33,87.68,12.32
